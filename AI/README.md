@@ -228,6 +228,9 @@
  * [sandbox-mcp](https://github.com/shanselman/sandbox-mcp)
    * MCP server + CLI that gives an AI agent a fresh, disposable Windows Sandbox machine to deploy, UI-test and tear down apps.
    * MCP 服务器与 CLI，给 AI Agent 一台可随时丢弃的 Windows Sandbox，用来部署、UI 测试并拆除应用。
+ * [xerj](https://github.com/xerj-org/xerj)
+   * AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG.
+   * 面向 Agent 的 Rust 单二进制搜索引擎与 MCP：索引代码、文档、日志和 PDF，支持 BM25 / 向量 / 混合检索、Agent 记忆和 RAG，API 兼容 Elasticsearch。
 
 ## Agent
  * [Auto-GPT](https://github.com/Significant-Gravitas/AutoGPT)
@@ -319,6 +322,9 @@
  * [opengame](https://github.com/nexu-io/opengame)
    * The Super Game Agent — Unity & Unreal for AI agents. Turn 20+ coding agents into a full-stack AI game studio: remix 25 playable templates and publish 3D & mini-games.
    * 面向 AI Agent 的开源游戏开发框架：把 Claude Code、Codex、DeepSeek 等编码 Agent 变成全栈游戏工作室，可 remix 模板并发布 3D / 小游戏。
+ * [nod](https://github.com/n8n-io/nod)
+   * Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.
+   * n8n 团队开源的本机个人 Agent：自带沙箱电脑和浏览器，催发票、准备会议、取消试用等真实网页任务，行动前会征求确认。
 
 ## 模型社区
  * [ModelScope](https://www.modelscope.cn/home)

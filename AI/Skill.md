@@ -30,6 +30,12 @@
 - [inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill)
     - Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization
     - 用于优化本地 LLM 推理速度的 Agent Skill：先算理论上限，再对 decode、投机解码、prefill、KV、TTFT 做对照实验。
+- [obsidian-skills](https://github.com/obsidianmd/obsidian-skills)
+    - Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
+    - Obsidian 官方 Agent Skills：教编码 Agent 正确使用 Obsidian Flavored Markdown、Bases、JSON Canvas 和 CLI。
+- [app-store-compliance](https://github.com/mjmirza/app-store-compliance)
+    - Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.
+    - 给编码 Agent 用的应用商店合规 Skill：上架前扫描 App Store / Google Play 常见拒审模式，覆盖隐私清单、Data safety 与法规截止日期。
 
 ## Design
 
