@@ -74,6 +74,9 @@
  * [rea-video](https://github.com/JuneYaooo/rea-video)
    * Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it.
    * 逐镜头拆解视频（实拍、AI 生成或代码生成），判断制作方式并给出复刻方案，输出 VIDEO.md。
+ * [FreeVideo](https://github.com/FlashML-org/FreeVideo)
+   * Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware.
+   * 在本机用 MiniMax H3 生成视频，最低约 8GB 显存 / 16GB 内存，按硬件自动选择加速路径。
 
 ### Application
  * [chatbox](https://github.com/chatboxai/chatbox)
@@ -325,6 +328,9 @@
  * [nod](https://github.com/n8n-io/nod)
    * Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.
    * n8n 团队开源的本机个人 Agent：自带沙箱电脑和浏览器，催发票、准备会议、取消试用等真实网页任务，行动前会征求确认。
+ * [a2ui](https://github.com/a2ui-project/a2ui)
+   * Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.
+   * 开源生成式 UI 框架：Agent 流式下发布局数据，应用端用 React / Angular / Flutter / SwiftUI 等原生组件渲染。
 
 ## 模型社区
  * [ModelScope](https://www.modelscope.cn/home)

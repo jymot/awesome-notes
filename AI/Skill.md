@@ -36,6 +36,9 @@
 - [app-store-compliance](https://github.com/mjmirza/app-store-compliance)
     - Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.
     - 给编码 Agent 用的应用商店合规 Skill：上架前扫描 App Store / Google Play 常见拒审模式，覆盖隐私清单、Data safety 与法规截止日期。
+- [skillshare](https://github.com/runkids/skillshare)
+    - Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.
+    - 一条命令把 skills、agents、MCP、插件同步到 Claude Code、Codex、OpenCode、Pi 等 AI CLI，并方便团队共享。
 
 ## Design
 
