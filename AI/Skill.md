@@ -39,6 +39,9 @@
 - [skillshare](https://github.com/runkids/skillshare)
     - Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.
     - 一条命令把 skills、agents、MCP、插件同步到 Claude Code、Codex、OpenCode、Pi 等 AI CLI，并方便团队共享。
+- [ratchet](https://github.com/itsthecsguy/ratchet)
+    - Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.
+    - 把 CLAUDE.md、AGENTS.md、SKILL.md 中的约束编译成确定性规则，可在毫秒级做 skill 检查，并在工具调用时强制执行，支持多种编码 Agent。
 
 ## Design
 

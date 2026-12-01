@@ -51,6 +51,12 @@
  * [supervision](https://github.com/roboflow/supervision)
    * We write your reusable computer vision tools. 💜
    * 我们为您编写可重复使用的计算机视觉工具。无论您是需要从硬盘加载数据集，在图像或视频上绘制检测结果，还是计算一个区域中有多少检测结果。你可以信赖我们！ 🤝
+ * [truss](https://github.com/finiteloop/truss)
+   * A programming language designed for agent-written software: contracts with formally verified behaviors, optimized for human verification rather than human authorship.
+   * 面向 Agent 编写软件的编程语言：以可形式化验证的契约为核心，优化人类审验而非手写效率。作者 Bret Taylor，目前仍是原型。
+ * [gguf-radar](https://github.com/Root0ne/gguf-radar)
+   * Checks LLM model files for hidden malware and poisoned chat templates without running them, and can build a clean copy of a GGUF file.
+   * 在不运行模型的前提下扫描 GGUF / Safetensors 等模型文件中的隐藏恶意代码和被投毒的 chat template，必要时生成干净的 GGUF 副本。
 
 ### OCR
  * [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)
@@ -126,6 +132,9 @@
  * [shrink-anything](https://github.com/EL4CTEO/shrink-anything)
    * Less code, same tests passing: delete dead code, files, dependencies and assets, and keep each cut only if your own tests still pass.
    * 让编码 Agent 删除死代码、无用文件、依赖和资源，每次删减都用项目自己的测试验证，不过就回滚。
+ * [clara](https://github.com/sherwinvishesh/clara)
+   * Project management for teams that work with coding agents: the board is Markdown in your repo, people use a CLI or web board, agents use MCP, and work in git worktrees.
+   * 面向编码 Agent 协作的项目管理：看板是仓库里的 Markdown，人用 CLI 或网页看板，Agent 通过 MCP 认领工单、在 git worktree 中开发，并维护项目 Wiki。
 
 ### Deploy
  * [ollama](https://github.com/ollama/ollama)
