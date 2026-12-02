@@ -135,6 +135,9 @@
  * [clara](https://github.com/sherwinvishesh/clara)
    * Project management for teams that work with coding agents: the board is Markdown in your repo, people use a CLI or web board, agents use MCP, and work in git worktrees.
    * 面向编码 Agent 协作的项目管理：看板是仓库里的 Markdown，人用 CLI 或网页看板，Agent 通过 MCP 认领工单、在 git worktree 中开发，并维护项目 Wiki。
+ * [forma](https://github.com/wrong-nebula/forma)
+   * A compact pure-Rust 3D B-rep modeling engine for AI agents: declarative Forma-Pipe language, CLI, MCP server, and studio previews, in about 1.2 MB.
+   * 面向 Agent 的纯 Rust 三维建模引擎：声明式 Forma-Pipe 语言、CLI 与 MCP Server，体积约 1.2 MB，可做预览并导出常见 3D 格式。
 
 ### Deploy
  * [ollama](https://github.com/ollama/ollama)
@@ -166,6 +169,12 @@
  * [llm.asm](https://github.com/alesha-pro/llm.asm)
    * Qwen3-0.6B inference (14 KB), a bootable bare-metal LLM OS (24 KB), and a from-scratch Mini-GPT trainer with live Braille TUI — 100% pure x86-64 NASM, zero libc.
    * 纯 x86-64 汇编实现 Qwen3-0.6B 推理、可启动裸机 LLM 系统，以及从零训练 Mini-GPT 的训练器（带 Braille TUI），零 C / 零 libc。
+ * [ane-native](https://github.com/paoloanzn/ane-native)
+   * Inference library for the Apple Neural Engine (ANE): build a graph in C/C++ or supply MIL, then reuse a compiled session for new inputs.
+   * 在 Apple Neural Engine 上做推理的 C/C++ 库，既可以用 C/C++ 构图，也可以手写 MIL，编译后的会话可反复跑新的输入。
+ * [basinkv](https://github.com/zellige-ai/basinkv)
+   * Sparse KV offloading to host RAM and NVMe for llama.cpp, SGLang, and vLLM V1, with no retraining or new weights, and a bounded GPU working set.
+   * 面向 llama.cpp、SGLang 和 vLLM V1 的稀疏 KV Cache 卸载：把历史放到主机内存或 NVMe，GPU 上只保留固定大小的工作集，无需重新训练或改权重。
 
 ### 集群
   * [exo](https://github.com/exo-explore/exo)

@@ -42,6 +42,9 @@
 - [ratchet](https://github.com/itsthecsguy/ratchet)
     - Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.
     - 把 CLAUDE.md、AGENTS.md、SKILL.md 中的约束编译成确定性规则，可在毫秒级做 skill 检查，并在工具调用时强制执行，支持多种编码 Agent。
+- [ref-to-pptx-skill](https://github.com/forguse/ref-to-pptx-skill)
+    - Agent skill that turns a visual reference (PDF, PPTX, or screenshot) plus your outline into an editable PowerPoint, with an HTML preview first.
+    - 根据视觉参考稿（PDF、PPTX 或截图）和大纲生成可编辑 PowerPoint 的 Agent Skill，先出 HTML 预览，确认后再导出 PPTX。
 
 ## Design
 
