@@ -138,6 +138,9 @@
  * [forma](https://github.com/wrong-nebula/forma)
    * A compact pure-Rust 3D B-rep modeling engine for AI agents: declarative Forma-Pipe language, CLI, MCP server, and studio previews, in about 1.2 MB.
    * 面向 Agent 的纯 Rust 三维建模引擎：声明式 Forma-Pipe 语言、CLI 与 MCP Server，体积约 1.2 MB，可做预览并导出常见 3D 格式。
+ * [vork](https://github.com/voyager-so/vork)
+   * 3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.
+   * 面向 AI Agent 的 3D / 特效 / 动态图形引擎：Agent 用代码写镜头，在本机 GPU 上预览并迭代，输出由代码渲染而非生成式视频。
 
 ### Deploy
  * [ollama](https://github.com/ollama/ollama)
@@ -175,6 +178,9 @@
  * [basinkv](https://github.com/zellige-ai/basinkv)
    * Sparse KV offloading to host RAM and NVMe for llama.cpp, SGLang, and vLLM V1, with no retraining or new weights, and a bounded GPU working set.
    * 面向 llama.cpp、SGLang 和 vLLM V1 的稀疏 KV Cache 卸载：把历史放到主机内存或 NVMe，GPU 上只保留固定大小的工作集，无需重新训练或改权重。
+ * [openset-llm](https://github.com/opensetlabs/openset-llm)
+   * Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.
+   * 纯 CPU 本地 LLM 推理：无需 GPU，8GB 内存即可跑约 27B 模型，提供兼容 OpenAI 的 API 和聊天页。
 
 ### 集群
   * [exo](https://github.com/exo-explore/exo)
@@ -252,6 +258,9 @@
  * [xerj](https://github.com/xerj-org/xerj)
    * AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG.
    * 面向 Agent 的 Rust 单二进制搜索引擎与 MCP：索引代码、文档、日志和 PDF，支持 BM25 / 向量 / 混合检索、Agent 记忆和 RAG，API 兼容 Elasticsearch。
+ * [agy-fast](https://github.com/INK-Q/agy-fast)
+   * Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns, token quota and upload traffic without patching the client.
+   * 给 Google Antigravity 用的无侵入 MCP 加速插件：把高频搜索、符号大纲、多文件编辑和构建检查收成批量本地调用，降低延迟、token 配额和上传流量。
 
 ## Agent
  * [Auto-GPT](https://github.com/Significant-Gravitas/AutoGPT)
@@ -349,6 +358,9 @@
  * [a2ui](https://github.com/a2ui-project/a2ui)
    * Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.
    * 开源生成式 UI 框架：Agent 流式下发布局数据，应用端用 React / Angular / Flutter / SwiftUI 等原生组件渲染。
+ * [mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers)
+   * 20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs.
+   * 在 GitHub Actions 免费 runner 上并行跑最多 20 个 Claude Code 测试 Agent，各自占用一台 iOS Simulator / Android 模拟器，按人设探索 App 并提交带截图的缺陷报告。
 
 ## 模型社区
  * [ModelScope](https://www.modelscope.cn/home)
