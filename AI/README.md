@@ -181,6 +181,9 @@
  * [openset-llm](https://github.com/opensetlabs/openset-llm)
    * Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.
    * 纯 CPU 本地 LLM 推理：无需 GPU，8GB 内存即可跑约 27B 模型，提供兼容 OpenAI 的 API 和聊天页。
+ * [omlx](https://github.com/jundot/omlx)
+   * LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+   * 面向 Apple Silicon 的 LLM 推理服务，支持连续批处理和 SSD KV 缓存，可在 macOS 菜单栏管理。
 
 ### 集群
   * [exo](https://github.com/exo-explore/exo)
@@ -224,6 +227,9 @@
  * [songe](https://github.com/sous-labs/songe)
    * A training engine for your local model, using your idle compute
    * 用本机空闲算力微调本地模型：从你的对话里学偏好与纠错，空闲时训练 adapter，过关才切换。
+ * [Lyra](https://github.com/luka0x12/Lyra)
+   * A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.
+   * 单张 RTX 3060 Ti 从零训练 326M 参数 Transformer 的完整开源流程，包含数据流式构建、预训练、SFT 与终端对话推理，权重已发布到 Hugging Face。
 
 ### DeepSeek
  * [DeepEP](https://github.com/deepseek-ai/DeepEP)
@@ -361,6 +367,12 @@
  * [mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers)
    * 20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs.
    * 在 GitHub Actions 免费 runner 上并行跑最多 20 个 Claude Code 测试 Agent，各自占用一台 iOS Simulator / Android 模拟器，按人设探索 App 并提交带截图的缺陷报告。
+ * [openworker](https://github.com/andrewyng/openworker)
+   * A Desktop App for everyday work. A Harness SDK to power your AI ideas.
+   * Andrew Ng 团队开源的 AI 同事桌面应用 + Harness SDK：本机运行、可接云端或 Ollama 本地模型，支持权限审批与 OpenShell 沙箱，也可用 TS SDK / Rust 引擎构建自己的 Agent 应用。
+ * [openui](https://github.com/thesysdev/openui)
+   * The Open Standard for Generative UI
+   * 全栈、框架无关的生成式 UI 框架，核心是面向流式输出的 OpenUI Lang，提供 React / Vue / Svelte / Angular 运行时和图表、表单、表格等内置组件库。
 
 ## 模型社区
  * [ModelScope](https://www.modelscope.cn/home)

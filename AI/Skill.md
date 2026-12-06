@@ -45,6 +45,9 @@
 - [ref-to-pptx-skill](https://github.com/forguse/ref-to-pptx-skill)
     - Agent skill that turns a visual reference (PDF, PPTX, or screenshot) plus your outline into an editable PowerPoint, with an HTML preview first.
     - 根据视觉参考稿（PDF、PPTX 或截图）和大纲生成可编辑 PowerPoint 的 Agent Skill，先出 HTML 预览，确认后再导出 PPTX。
+- [icm-architect](https://github.com/RinDig/icm-architect)
+    - Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
+    - 把流程、想法或问题设计成 ICM 工作区（用编号文件夹 + Markdown 作为 Agent 架构）的 Agent Skill，也可审计并重构已有目录/仓库，入口为 AGENTS.md，兼容 Claude Code、Codex、Gemini CLI 等。
 
 ## Design
 
