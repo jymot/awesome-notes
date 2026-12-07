@@ -184,6 +184,9 @@
  * [omlx](https://github.com/jundot/omlx)
    * LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
    * 面向 Apple Silicon 的 LLM 推理服务，支持连续批处理和 SSD KV 缓存，可在 macOS 菜单栏管理。
+ * [MFlashKV](https://github.com/MiniMax-AI/MFlashKV)
+   * MFlashKV lets accelerator kernels read and write 4 KiB blocks on an NVMe SSD.
+   * MiniMax 开源的 GPU/NPU 直连 NVMe 读写库：让 CUDA（SM90+）或昇腾 950 内核直接以 4 KiB 块读写 SSD，用于 KV 缓存卸载等场景，附论文。
 
 ### 集群
   * [exo](https://github.com/exo-explore/exo)
@@ -213,6 +216,9 @@
  * [PageIndex](https://github.com/VectifyAI/PageIndex)
    * Document Index for Vectorless, Reasoning-based RAG
    * 无需向量库的推理式 RAG：把长文档建成树状目录索引，让 LLM 像人一样逐层查找答案。
+ * [OpenEmbed](https://github.com/UCSC-VLAA/OpenEmbed)
+   * OpenEmbed: frontier multimodal embedding models (0.8B to 9B) with open data, code, and weights
+   * UCSC-VLAA 开源的多模态向量模型（0.8B–9B，基于 Qwen3.5），把文本、图片、文档页嵌入同一空间，训练数据、代码与权重全部公开。
 
 ### 微调
  * [unsloth](https://github.com/unslothai/unsloth)
@@ -267,6 +273,9 @@
  * [agy-fast](https://github.com/INK-Q/agy-fast)
    * Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns, token quota and upload traffic without patching the client.
    * 给 Google Antigravity 用的无侵入 MCP 加速插件：把高频搜索、符号大纲、多文件编辑和构建检查收成批量本地调用，降低延迟、token 配额和上传流量。
+ * [sculta](https://github.com/wrong-nebula/sculta)
+   * A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
+   * 面向 AI Agent 的纯 Rust 无头 3D 建模引擎，用声明式 Sculta-Pipe 语言替代 headless Blender 的 bpy 脚本，提供 CLI、WASM 与 MCP Server。
 
 ## Agent
  * [Auto-GPT](https://github.com/Significant-Gravitas/AutoGPT)
@@ -373,6 +382,12 @@
  * [openui](https://github.com/thesysdev/openui)
    * The Open Standard for Generative UI
    * 全栈、框架无关的生成式 UI 框架，核心是面向流式输出的 OpenUI Lang，提供 React / Vue / Svelte / Angular 运行时和图表、表单、表格等内置组件库。
+ * [nanolize](https://github.com/NVlabs/nanolize)
+   * Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.
+   * NVIDIA NVlabs 开源的代码瘦身工具：借助 Claude Code / Codex / Gemini 等编码 Agent 把仓库从头重写成精简版，代码量减半并保留选定行为，以插件形式提供 Skills 与 MCP Server。
+ * [how-agentic](https://github.com/datawhalechina/how-agentic)
+   * How-Agentic: 从零开始设计智能体 (a hands-on handbook for designing AI agents)
+   * Datawhale 出品的《从零开始设计智能体》学习手册：上篇讲 Agent Loop、工具与 MCP/Skills、上下文、RAG 与记忆，下篇覆盖记忆、多智能体、自进化、Agentic RL、具身智能与 Agent Infra，配套代码实践。
 
 ## 模型社区
  * [ModelScope](https://www.modelscope.cn/home)
