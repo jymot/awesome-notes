@@ -388,6 +388,9 @@
  * [how-agentic](https://github.com/datawhalechina/how-agentic)
    * How-Agentic: 从零开始设计智能体 (a hands-on handbook for designing AI agents)
    * Datawhale 出品的《从零开始设计智能体》学习手册：上篇讲 Agent Loop、工具与 MCP/Skills、上下文、RAG 与记忆，下篇覆盖记忆、多智能体、自进化、Agentic RL、具身智能与 Agent Infra，配套代码实践。
+ * [craft-anything](https://github.com/storytold/craft-anything)
+   * Craft Anything: understand how any software works, and craft your own.
+   * ArtCraft 团队的纯 Rust 开源净室引擎（桌面应用与 CLI）：按研究、构建、检查、就绪四步分析网站/应用/游戏并给出证据，无界面调用本机 Claude Code 按指定技术栈重建；自身是提供 314 个工具的 MCP 服务器，可接入 Claude Code、Codex、Cursor。早期 alpha，仅限自有或获授权软件。
 
 ## 模型社区
  * [ModelScope](https://www.modelscope.cn/home)
