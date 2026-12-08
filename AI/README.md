@@ -83,6 +83,9 @@
  * [FreeVideo](https://github.com/FlashML-org/FreeVideo)
    * Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware.
    * 在本机用 MiniMax H3 生成视频，最低约 8GB 显存 / 16GB 内存，按硬件自动选择加速路径。
+ * [Vidu-S3](https://github.com/shengshu-ai/Vidu-S3)
+   * The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.
+   * 生数科技开源的实时视频模型 Vidu S3：实时数字人（口型与肢体动作）和实时视频编辑，可流式输出 1080p，附推理代码、浏览器端 Studio 与技术报告，权重发布在 Hugging Face / ModelScope（Vidu S3 社区模型许可）。
 
 ### Application
  * [chatbox](https://github.com/chatboxai/chatbox)
@@ -123,7 +126,7 @@
  * [lot-map](https://github.com/alexeyw/lot-map)
    * Claude Code plugin showing a live local map of tool calls, model steps, hooks, skills and subagents beside the chat.
    * Claude Code 插件，在聊天旁边实时展示本机工具调用、模型步骤、钩子、技能和子 Agent 的地图。
- * [open-artifact](https://github.com/JimLiu/open-artifact)
+ * [open-artifacts](https://github.com/openartifactsai/open-artifacts)
    * Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.
    * 开源、与 Agent/模型无关的 Artifacts 方案，幻灯片、UI 设计、白板、表格、看板、文档等都以本地纯文件保存，可编辑、批注和导出。
  * [fast-anything](https://github.com/EL4CTEO/fast-anything)
@@ -135,9 +138,6 @@
  * [clara](https://github.com/sherwinvishesh/clara)
    * Project management for teams that work with coding agents: the board is Markdown in your repo, people use a CLI or web board, agents use MCP, and work in git worktrees.
    * 面向编码 Agent 协作的项目管理：看板是仓库里的 Markdown，人用 CLI 或网页看板，Agent 通过 MCP 认领工单、在 git worktree 中开发，并维护项目 Wiki。
- * [forma](https://github.com/wrong-nebula/forma)
-   * A compact pure-Rust 3D B-rep modeling engine for AI agents: declarative Forma-Pipe language, CLI, MCP server, and studio previews, in about 1.2 MB.
-   * 面向 Agent 的纯 Rust 三维建模引擎：声明式 Forma-Pipe 语言、CLI 与 MCP Server，体积约 1.2 MB，可做预览并导出常见 3D 格式。
  * [vork](https://github.com/voyager-so/vork)
    * 3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.
    * 面向 AI Agent 的 3D / 特效 / 动态图形引擎：Agent 用代码写镜头，在本机 GPU 上预览并迭代，输出由代码渲染而非生成式视频。
@@ -187,6 +187,9 @@
  * [MFlashKV](https://github.com/MiniMax-AI/MFlashKV)
    * MFlashKV lets accelerator kernels read and write 4 KiB blocks on an NVMe SSD.
    * MiniMax 开源的 GPU/NPU 直连 NVMe 读写库：让 CUDA（SM90+）或昇腾 950 内核直接以 4 KiB 块读写 SSD，用于 KV 缓存卸载等场景，附论文。
+ * [magnitude](https://github.com/magnitudedev/magnitude)
+   * Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
+   * 开源本地推理引擎：把模型分散到 GPU、内存和 SSD 上，普通 Mac / PC 也能跑大模型；支持 Apple Silicon、NVIDIA、AMD、Intel 和纯 CPU，可一键接入 Pi、OpenCode、Codex、Claude Code 等 Agent。
 
 ### 集群
   * [exo](https://github.com/exo-explore/exo)
@@ -391,6 +394,9 @@
  * [craft-anything](https://github.com/storytold/craft-anything)
    * Craft Anything: understand how any software works, and craft your own.
    * ArtCraft 团队的纯 Rust 开源净室引擎（桌面应用与 CLI）：按研究、构建、检查、就绪四步分析网站/应用/游戏并给出证据，无界面调用本机 Claude Code 按指定技术栈重建；自身是提供 314 个工具的 MCP 服务器，可接入 Claude Code、Codex、Cursor。早期 alpha，仅限自有或获授权软件。
+ * [Game-Anything](https://github.com/HKUDS/Game-Anything)
+   * Game-Anything: Play Games. Learn Anything. Turn anything you want to learn into an interactive game—with AI.
+   * 港大 HKUDS 开源的 AI 游戏化学习平台：把想学的知识交给编码 Agent（Claude Code、Codex 等），生成把知识点写进规则的浏览器游戏，按“学习 → 构建 → 游玩 → 反思 → 改进”循环边玩边学；游戏也可作为 AI Agent 的训练与竞技环境。
 
 ## 模型社区
  * [ModelScope](https://www.modelscope.cn/home)
