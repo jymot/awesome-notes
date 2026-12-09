@@ -397,6 +397,9 @@
  * [Game-Anything](https://github.com/HKUDS/Game-Anything)
    * Game-Anything: Play Games. Learn Anything. Turn anything you want to learn into an interactive game—with AI.
    * 港大 HKUDS 开源的 AI 游戏化学习平台：把想学的知识交给编码 Agent（Claude Code、Codex 等），生成把知识点写进规则的浏览器游戏，按“学习 → 构建 → 游玩 → 反思 → 改进”循环边玩边学；游戏也可作为 AI Agent 的训练与竞技环境。
+ * [hindsight](https://github.com/hindsightai/hindsight)
+   * Hindsight: Agent Memory That Learns
+   * 面向 Agent 的长期记忆系统：不只召回对话历史，而是把世界事实、自身经历、由证据汇总的观察和心智模型组织起来，通过 retain / recall / reflect 让 Agent 随时间学习。MIT 许可，附论文。
 
 ## 模型社区
  * [ModelScope](https://www.modelscope.cn/home)
