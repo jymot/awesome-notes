@@ -126,9 +126,6 @@
  * [lot-map](https://github.com/alexeyw/lot-map)
    * Claude Code plugin showing a live local map of tool calls, model steps, hooks, skills and subagents beside the chat.
    * Claude Code 插件，在聊天旁边实时展示本机工具调用、模型步骤、钩子、技能和子 Agent 的地图。
- * [open-artifacts](https://github.com/openartifactsai/open-artifacts)
-   * Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.
-   * 开源、与 Agent/模型无关的 Artifacts 方案，幻灯片、UI 设计、白板、表格、看板、文档等都以本地纯文件保存，可编辑、批注和导出。
  * [fast-anything](https://github.com/EL4CTEO/fast-anything)
    * Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.
    * 先 profile 找出 Python/Node/Ruby 等应用里最慢的函数，让编码 Agent 只把这部分移植到 Rust，用真实调用录制验证结果一致后再替换，可回退。
@@ -141,6 +138,9 @@
  * [vork](https://github.com/voyager-so/vork)
    * 3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.
    * 面向 AI Agent 的 3D / 特效 / 动态图形引擎：Agent 用代码写镜头，在本机 GPU 上预览并迭代，输出由代码渲染而非生成式视频。
+ * [LangBot](https://github.com/langbot-app/LangBot)
+   * AI agents that work in your chats. Bring AI assistants into Slack, Discord, Telegram, WeChat, QQ, Lark and other chat apps to look after your community, take routine work off your team and answer customer questions.
+   * 开源多平台 AI 机器人平台：把 AI 助手接进微信、QQ、飞书、钉钉、Slack、Discord 等聊天软件，支持工作流、Agent、知识库编排和插件系统，可自托管，也可在线使用。
 
 ### Deploy
  * [ollama](https://github.com/ollama/ollama)
