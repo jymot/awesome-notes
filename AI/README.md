@@ -86,6 +86,12 @@
  * [Vidu-S3](https://github.com/shengshu-ai/Vidu-S3)
    * The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.
    * 生数科技开源的实时视频模型 Vidu S3：实时数字人（口型与肢体动作）和实时视频编辑，可流式输出 1080p，附推理代码、浏览器端 Studio 与技术报告，权重发布在 Hugging Face / ModelScope（Vidu S3 社区模型许可）。
+ * [hyperframes](https://github.com/heygen-com/hyperframes)
+   * Open-source AI video editor by HeyGen: edit your own footage, or create and remake videos with Claude Code, Codex or the free Studio app. Write HTML, render MP4.
+   * HeyGen 开源的 AI 视频编辑器：用 HTML 描述画面并渲染成 MP4，可配合 Claude Code、Codex 或免费 Studio 应用剪辑和生成视频。
+ * [Concat](https://github.com/jub0t/Concat)
+   * The open-source CapCut alternative (with MCP).
+   * 开源的剪映（CapCut）替代品，内置 MCP，可让 AI Agent 直接操作剪辑。
 
 ### Application
  * [chatbox](https://github.com/chatboxai/chatbox)
@@ -190,6 +196,9 @@
  * [magnitude](https://github.com/magnitudedev/magnitude)
    * Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
    * 开源本地推理引擎：把模型分散到 GPU、内存和 SSD 上，普通 Mac / PC 也能跑大模型；支持 Apple Silicon、NVIDIA、AMD、Intel 和纯 CPU，可一键接入 Pi、OpenCode、Codex、Claude Code 等 Agent。
+ * [llmfit](https://github.com/AlexsJones/llmfit)
+   * Hundreds of models & providers. One command to find what runs on your hardware.
+   * 一条命令检测本机硬件，找出能在本地跑起来的模型和推理后端。
 
 ### 集群
   * [exo](https://github.com/exo-explore/exo)

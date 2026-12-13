@@ -59,3 +59,6 @@
 - [inkworks-skill](https://github.com/Moh4696/inkworks-skill)
     - Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.
     - 让编码 Agent 生成工程图风格的交互式 3D 原理页：用 three.js 原语和解析运动学展示发动机、泵等机械如何运转。
+- [security-audit-skill](https://github.com/cloudflare/security-audit-skill)
+    - A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings. By Cloudflare.
+    - Cloudflare 开源的编码 Agent 安全审计 Skill：分阶段审计代码，结论经独立验证并输出机器可读的结果。
