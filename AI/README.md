@@ -147,6 +147,9 @@
  * [LangBot](https://github.com/langbot-app/LangBot)
    * AI agents that work in your chats. Bring AI assistants into Slack, Discord, Telegram, WeChat, QQ, Lark and other chat apps to look after your community, take routine work off your team and answer customer questions.
    * 开源多平台 AI 机器人平台：把 AI 助手接进微信、QQ、飞书、钉钉、Slack、Discord 等聊天软件，支持工作流、Agent、知识库编排和插件系统，可自托管，也可在线使用。
+ * [ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)
+   * Text to whole songs on your own computer, streamed faster than they play (MLX, PyTorch/vLLM and C++).
+   * 本地运行的开源 AI 音乐生成模型：输入文字即可生成整首带人声的歌曲，生成速度快于播放速度，Apache-2.0
 
 ### Deploy
  * [ollama](https://github.com/ollama/ollama)
@@ -409,6 +412,9 @@
  * [hindsight](https://github.com/hindsightai/hindsight)
    * Hindsight: Agent Memory That Learns
    * 面向 Agent 的长期记忆系统：不只召回对话历史，而是把世界事实、自身经历、由证据汇总的观察和心智模型组织起来，通过 retain / recall / reflect 让 Agent 随时间学习。MIT 许可，附论文。
+ * [FreeHand](https://github.com/microsoft/FreeHand)
+   * An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, and a context the model manages itself.
+   * 微软开源的极简 Agent 运行框架：只给前沿模型一个 bash 工具和约 200 字提示，让模型自己管理上下文；论文基准中成本更低、得分更高（Alpha，无沙箱，建议在容器中运行）
 
 ## 模型社区
  * [ModelScope](https://www.modelscope.cn/home)
