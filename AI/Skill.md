@@ -48,6 +48,9 @@
 - [icm-architect](https://github.com/RinDig/icm-architect)
     - Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
     - 把流程、想法或问题设计成 ICM 工作区（用编号文件夹 + Markdown 作为 Agent 架构）的 Agent Skill，也可审计并重构已有目录/仓库，入口为 AGENTS.md，兼容 Claude Code、Codex、Gemini CLI 等。
+- [mattpocock skills](https://github.com/mattpocock/skills)
+    - Skills for Real Engineers. Straight from my .agents directory.
+    - Matt Pocock 日常工程中使用的 Agent Skills：小而可组合、适用任意模型，强调保留开发者对流程的掌控，而不是 vibe coding。
 
 ## Design
 

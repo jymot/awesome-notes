@@ -415,6 +415,9 @@
  * [FreeHand](https://github.com/microsoft/FreeHand)
    * An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, and a context the model manages itself.
    * 微软开源的极简 Agent 运行框架：只给前沿模型一个 bash 工具和约 200 字提示，让模型自己管理上下文；论文基准中成本更低、得分更高（Alpha，无沙箱，建议在容器中运行）
+ * [freefall](https://github.com/walidboulanouar/freefall)
+   * The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+   * macOS 上的开源语音 + 屏幕 Agent：边说边看屏幕并直接点击操作，可接 OpenAI、Anthropic、Gemini、OpenRouter 或本地模型，快速判断交给小模型、大模型只负责规划。MIT 许可，需 macOS 14+。
 
 ## 模型社区
  * [ModelScope](https://www.modelscope.cn/home)
