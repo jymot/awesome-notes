@@ -234,6 +234,9 @@
  * [OpenEmbed](https://github.com/UCSC-VLAA/OpenEmbed)
    * OpenEmbed: frontier multimodal embedding models (0.8B to 9B) with open data, code, and weights
    * UCSC-VLAA 开源的多模态向量模型（0.8B–9B，基于 Qwen3.5），把文本、图片、文档页嵌入同一空间，训练数据、代码与权重全部公开。
+ * [ontology-anything](https://github.com/gogoymh/ontology-anything)
+   * Turn any data (text, documents, images, audio, video) into a verified, schema-grounded ontology with provenance for every fact.
+   * 把文本、文档、图片、音视频统一抽取成带出处、按 Schema 校验的实体与关系本体，单个无状态 Rust 微服务，提供 HTTP/gRPC 接口，可供 Agent 调用，Apache-2.0。
 
 ### 微调
  * [unsloth](https://github.com/unslothai/unsloth)
@@ -418,6 +421,12 @@
  * [freefall](https://github.com/walidboulanouar/freefall)
    * The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
    * macOS 上的开源语音 + 屏幕 Agent：边说边看屏幕并直接点击操作，可接 OpenAI、Anthropic、Gemini、OpenRouter 或本地模型，快速判断交给小模型、大模型只负责规划。MIT 许可，需 macOS 14+。
+ * [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
+   * from vibe coding to agentic engineering - practice makes claude perfect
+   * Claude Code 最佳实践合集：系统整理 Subagents、Commands、Skills、Hooks 等用法，每条都附官方文档出处和可运行的示例实现，持续跟进更新。
+ * [omega](https://github.com/future-agi/omega)
+   * Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams.
+   * Future AGI 开源的长时运行 Agent 框架：面向持续数小时到数天、可从崩溃恢复并自我改进的 Agent 与多 Agent 团队，TypeScript 框架加 Python 客户端，Apache-2.0。
 
 ## 模型社区
  * [ModelScope](https://www.modelscope.cn/home)
