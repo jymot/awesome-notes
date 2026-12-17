@@ -51,6 +51,9 @@
 - [mattpocock skills](https://github.com/mattpocock/skills)
     - Skills for Real Engineers. Straight from my .agents directory.
     - Matt Pocock 日常工程中使用的 Agent Skills：小而可组合、适用任意模型，强调保留开发者对流程的掌控，而不是 vibe coding。
+- [gemini-skills](https://github.com/google-gemini/gemini-skills)
+    - Skills for the Gemini API, SDK and model/agent interactions
+    - Google 官方的 Gemini API Agent Skills：给编码 Agent 补上 Gemini API、SDK 与最新最佳实践的知识，Apache-2.0。
 
 ## Design
 

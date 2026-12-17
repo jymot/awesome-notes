@@ -150,6 +150,9 @@
  * [ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)
    * Text to whole songs on your own computer, streamed faster than they play (MLX, PyTorch/vLLM and C++).
    * 本地运行的开源 AI 音乐生成模型：输入文字即可生成整首带人声的歌曲，生成速度快于播放速度，Apache-2.0
+ * [Caramel-2](https://github.com/naklecha/caramel-2)
+   * Caramel-2, a 1.1B parameter text-to-speech model that runs on your MacBook.
+   * 1.1B 参数的开源语音合成模型，在 Apple Silicon Mac 上离线运行，两种英文音色、六种语气，能自然地笑、停顿和结巴，权重在 Hugging Face，Apache-2.0，可商用。
 
 ### Deploy
  * [ollama](https://github.com/ollama/ollama)
@@ -427,6 +430,9 @@
  * [omega](https://github.com/future-agi/omega)
    * Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams.
    * Future AGI 开源的长时运行 Agent 框架：面向持续数小时到数天、可从崩溃恢复并自我改进的 Agent 与多 Agent 团队，TypeScript 框架加 Python 客户端，Apache-2.0。
+ * [TokenEconomizer](https://github.com/microsoft/TokenEconomizer)
+   * Experience-Driven Black-Box Cost Control for Coding Agents
+   * 微软研究院与 UC Berkeley 开源的编码 Agent 成本控制方案：不改模型内部，靠历史经验在黑盒层面控制 Coding Agent 的 token 花费，附论文，MIT 许可。
 
 ## 模型社区
  * [ModelScope](https://www.modelscope.cn/home)
