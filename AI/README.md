@@ -92,6 +92,9 @@
  * [Concat](https://github.com/jub0t/Concat)
    * The open-source CapCut alternative (with MCP).
    * 开源的剪映（CapCut）替代品，内置 MCP，可让 AI Agent 直接操作剪辑。
+ * [cinetic](https://github.com/Leonxlnx/cinetic)
+   * Cinematic launch films and motion design from code, directed by your coding agent.
+   * 由编码 Agent 执导的代码化电影级发布片与动效设计工具，可用代码生成产品宣传片与动效视频，MIT 许可。
 
 ### Application
  * [chatbox](https://github.com/chatboxai/chatbox)
@@ -205,6 +208,9 @@
  * [llmfit](https://github.com/AlexsJones/llmfit)
    * Hundreds of models & providers. One command to find what runs on your hardware.
    * 一条命令检测本机硬件，找出能在本地跑起来的模型和推理后端。
+ * [ds4](https://github.com/antirez/ds4)
+   * DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
+   * Redis 作者 antirez 用 C 编写的 DeepSeek 4 Flash / PRO 本地推理引擎，支持 Metal、CUDA 和 ROCm，MIT 许可。
 
 ### 集群
   * [exo](https://github.com/exo-explore/exo)
@@ -297,6 +303,9 @@
  * [sculta](https://github.com/wrong-nebula/sculta)
    * A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
    * 面向 AI Agent 的纯 Rust 无头 3D 建模引擎，用声明式 Sculta-Pipe 语言替代 headless Blender 的 bpy 脚本，提供 CLI、WASM 与 MCP Server。
+ * [DroidPod](https://github.com/HyunSeob/droidpod)
+   * Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.
+   * 把闲置 Android 手机变成 AI Agent 可操控的远程 MCP Server：单个 APK 安装即可，无需连接电脑和 Root，MIT 许可。
 
 ## Agent
  * [Auto-GPT](https://github.com/Significant-Gravitas/AutoGPT)
@@ -433,6 +442,9 @@
  * [TokenEconomizer](https://github.com/microsoft/TokenEconomizer)
    * Experience-Driven Black-Box Cost Control for Coding Agents
    * 微软研究院与 UC Berkeley 开源的编码 Agent 成本控制方案：不改模型内部，靠历史经验在黑盒层面控制 Coding Agent 的 token 花费，附论文，MIT 许可。
+ * [Bob](https://github.com/Bndrwe/bob)
+   * 3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.
+   * 专为 AI Agent 打造的零依赖 3D 建模、布光与路径追踪引擎（单个 1.1 MB 文件），支持 Agent 写脚本、读取校验反馈并迭代生成模型、图片或视频，MIT 许可。
 
 ## 模型社区
  * [ModelScope](https://www.modelscope.cn/home)
@@ -452,3 +464,6 @@
  - [libfacedetection `An open source library for face detection in images. The face detection speed can reach 1500FPS.`](https://github.com/ShiqiYu/libfacedetection)
  - [opencv `opencv` `Open Source Computer Vision Library 跨平台计算机视觉库`](https://github.com/opencv/opencv)
  - [EasyPR `opencv` `EasyPR是一个开源的中文车牌识别系统，其目标是成为一个简单、高效、准确的非限制场景(unconstrained situation)下的车牌识别库`](https://github.com/liuruoze/EasyPR)
+ * [GNM](https://github.com/google/GNM)
+   * An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
+   * Google 开源的参数化人体模型与感知栈生态，首个发布包含 GNM Head，Apache-2.0 许可。
