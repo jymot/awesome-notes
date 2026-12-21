@@ -156,6 +156,12 @@
  * [Caramel-2](https://github.com/naklecha/caramel-2)
    * Caramel-2, a 1.1B parameter text-to-speech model that runs on your MacBook.
    * 1.1B 参数的开源语音合成模型，在 Apple Silicon Mac 上离线运行，两种英文音色、六种语气，能自然地笑、停顿和结巴，权重在 Hugging Face，Apache-2.0，可商用。
+ * [VoiceStudio](https://github.com/debpalash/VoiceStudio)
+   * VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
+   * 开源、全本地运行的 ElevenLabs 替代品，支持 646 种语言的音色克隆、声音设计、视频配音、听写转写与有声书制作，AGPL-3.0 许可。
+ * [anarlog](https://github.com/fastrepl/anarlog)
+   * Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+   * 开源、本地优先的私密会议 AI 笔记工具（Granola 开源替代），基于 Rust/GPUI 与本地 SQLite，无需拉会议机器人、支持自带 Key，MIT 许可。
 
 ### Deploy
  * [ollama](https://github.com/ollama/ollama)
@@ -246,6 +252,9 @@
  * [ontology-anything](https://github.com/gogoymh/ontology-anything)
    * Turn any data (text, documents, images, audio, video) into a verified, schema-grounded ontology with provenance for every fact.
    * 把文本、文档、图片、音视频统一抽取成带出处、按 Schema 校验的实体与关系本体，单个无状态 Rust 微服务，提供 HTTP/gRPC 接口，可供 Agent 调用，Apache-2.0。
+ * [knolo-core](https://github.com/HiveForensics-AI/knolo-core)
+   * The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
+   * 面向 AI Agent 的开源知识共享框架：将知识打包为可移植、可校验的 Knowledge Image，按摘要固定版本并通过 MCP 本地挂载，本地优先、确定性检索且无需向量数据库，Apache-2.0 许可。
 
 ### 微调
  * [unsloth](https://github.com/unslothai/unsloth)
@@ -268,6 +277,9 @@
  * [DeepEP](https://github.com/deepseek-ai/DeepEP)
    * DeepEP: an efficient expert-parallel communication library
    * 高效的专家并行通信库
+ * [3FS](https://github.com/deepseek-ai/3FS)
+   * A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
+   * DeepSeek 开源的高性能分布式文件系统（Fire-Flyer File System），面向 AI 训练与推理负载优化，MIT 许可。
 
 ## MCP
  * [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)
@@ -445,6 +457,9 @@
  * [Bob](https://github.com/Bndrwe/bob)
    * 3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.
    * 专为 AI Agent 打造的零依赖 3D 建模、布光与路径追踪引擎（单个 1.1 MB 文件），支持 Agent 写脚本、读取校验反馈并迭代生成模型、图片或视频，MIT 许可。
+ * [jcode](https://github.com/1jehuang/jcode)
+   * High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows.
+   * 用 Rust 编写的高性能编码 Agent 运行框架，专为重度多 Agent 开发工作流打造，MIT 许可。
 
 ## 模型社区
  * [ModelScope](https://www.modelscope.cn/home)

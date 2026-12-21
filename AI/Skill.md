@@ -68,3 +68,6 @@
 - [security-audit-skill](https://github.com/cloudflare/security-audit-skill)
     - A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings. By Cloudflare.
     - Cloudflare 开源的编码 Agent 安全审计 Skill：分阶段审计代码，结论经独立验证并输出机器可读的结果。
+- [MengTo/Skills](https://github.com/MengTo/Skills)
+    - Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents.
+    - DesignCode 出品的面向设计师与开发者的 Agent Skills 集合，覆盖落地页、游戏与视觉构建场景，适用 Codex、Claude Code、Cursor 等编码 Agent，MIT 许可。
